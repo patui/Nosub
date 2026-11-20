@@ -18,6 +18,7 @@ Nosub QQ群：870178887（仅限字幕相关）
 
 #### 演示视频
 
+- [Nosub开发记录EP39 Nosub v4.3.2 适配国产Linux与Windows ARM](https://www.bilibili.com/video/BV1Y8si6REpZ)
 - [Nosub开发记录EP38 Nosub v4.2.0 永久会员离线授权](https://www.bilibili.com/video/BV1JHxd6dEjL)
 - [Nosub开发记录EP37 Nosub v4.0.4 修复Linux软件渲染黑屏](https://www.bilibili.com/video/BV1Zqpu6EEzj)
 - [Nosub开发记录EP36 Nosub v4.0.0版本](https://www.bilibili.com/video/BV1JFHE6rEjC)
@@ -58,13 +59,12 @@ Nosub QQ群：870178887（仅限字幕相关）
 - 支持批量语音识别
 
 ###### （一）Nosub的支持平台：
-- [x] Windows fox x64（Windows10，版本号 >=1809，QT6限制，以及Windows 11）
-- [x] MacOS (arm x64 M芯片，macOS 15+)
-- [x] Linux (x64  ldd (GNU libc) >=2.34)
-- [x] 国产银河麒麟V10SP1 (x64  ldd (GNU libc) >=2.31)
+- [x] MacOS (ARM x64 M芯片，macOS 15+)
 - [ ] MacOS (Intel芯片)（暂时没有开发机）
-- [ ] Windows fox arm 64 （暂时没有开发机）
-- [ ] Linux fox arm 64 （暂时没有开发机）
+- [x] Windows fox x64（Windows10，版本号 >=1809，QT6限制，以及Windows 11）
+- [x] Windows fox ARM 64
+- [x] Linux fox x86-64  (ldd (GNU libc) >=2.31)
+- [x] Linux fox ARM 64 (ldd (GNU libc) >=2.31)
 
 ###### （二） Nosub的核心组件：
 - [x] 视频播放器
