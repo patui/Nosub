@@ -13,9 +13,6 @@ Nosub QQ群：870178887（仅限字幕相关）
 ```
 #### [软件下载](https://github.com/patui/Nosub/releases)
 
-[Qwen3-ASR-GUUF版本模型资源](https://github.com/patui/Nosub/releases/tag/model)
-
-
 #### 演示视频
 
 - [Nosub开发记录EP39 Nosub v4.3.2 适配国产Linux与Windows ARM](https://www.bilibili.com/video/BV1Y8si6REpZ)
