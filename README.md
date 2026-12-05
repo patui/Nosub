@@ -14,6 +14,7 @@ Nosub QQ群：870178887（仅限字幕相关）
 
 #### 演示视频
 
+- [Nosub开发记录EP40 Nosub v4.4.0 中文一次成稿](https://www.bilibili.com/video/BV1zukazyEcy)
 - [Nosub开发记录EP39 Nosub v4.3.2 适配国产Linux与Windows ARM](https://www.bilibili.com/video/BV1Y8si6REpZ)
 - [Nosub开发记录EP38 Nosub v4.2.0 永久会员离线授权](https://www.bilibili.com/video/BV1JHxd6dEjL)
 - [Nosub开发记录EP37 Nosub v4.0.4 修复Linux软件渲染黑屏](https://www.bilibili.com/video/BV1Zqpu6EEzj)
